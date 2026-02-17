@@ -3,10 +3,34 @@
 User-agent: *
 Allow: /
 
-# Sitemap location
-Sitemap: https://yoursite.com/sitemap-index.xml
+# Specific rules for search engines
+User-agent: Googlebut
+Disallow:
+
+User-agent: Bingbot
+Disallow:
 
 # Disallow crawling of certain paths (customize as needed)
 Disallow: /api/
 Disallow: /admin/
 Disallow: /*.json$
+Disallow: /.env
+Disallow: /node_modules/
+
+# Set crawl delay for bots (optional, in seconds)
+Crawl-delay: 1
+
+# Sitemap location
+Sitemap: https://yoursite.com/sitemap-index.xml
+
+# Additional best practices for local SEO
+# These help search engines find and understand your site better
+Allow: /
+Allow: /*.css$
+Allow: /*.js$
+Allow: /*.jpg$
+Allow: /*.jpeg$
+Allow: /*.png$
+Allow: /*.gif$
+Allow: /*.webp$
+Allow: /*.svg$

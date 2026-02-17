@@ -1,0 +1,21 @@
+<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#grad)"/>
+  
+  <!-- Circle accent -->
+  <circle cx="1100" cy="100" r="150" fill="rgba(255, 255, 255, 0.1)"/>
+  <circle cx="100" cy="550" r="120" fill="rgba(255, 255, 255, 0.1)"/>
+  
+  <!-- Text -->
+  <text x="600" y="280" font-size="72" font-weight="bold" text-anchor="middle" fill="white" font-family="system-ui, -apple-system, sans-serif">
+    Your Site Title
+  </text>
+  <text x="600" y="360" font-size="32" text-anchor="middle" fill="rgba(255, 255, 255, 0.9)" font-family="system-ui, -apple-system, sans-serif">
+    A production-ready Astro starter
+  </text>
+</svg>

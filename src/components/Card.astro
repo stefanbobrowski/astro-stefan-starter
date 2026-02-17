@@ -5,11 +5,7 @@ interface Props {
   as?: 'div' | 'article' | 'section';
 }
 
-const { 
-  variant = 'default',
-  padding = 'md',
-  as: Tag = 'div'
-} = Astro.props;
+const { variant = 'default', padding = 'md', as: Tag = 'div' } = Astro.props;
 ---
 
 <Tag class={`card card--${variant} card--padding-${padding}`}>

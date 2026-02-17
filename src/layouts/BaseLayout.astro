@@ -10,10 +10,10 @@ interface Props {
 }
 
 const {
-  title = "Astro Starter Kit",
-  description = "Fast, clean, SEO-first Astro site",
-  image = "/og-image.jpg",
-  siteName = "Astro Starter Kit",
+  title = 'Astro Starter Kit',
+  description = 'Fast, clean, SEO-first Astro site',
+  image = '/og-image.jpg',
+  siteName = 'Astro Starter Kit',
 } = Astro.props;
 
 const fullTitle = title === siteName ? title : `${title} | ${siteName}`;
@@ -31,24 +31,24 @@ const fullImageURL = new URL(image, Astro.site || 'http://localhost:4321').href;
     <!-- Primary Meta Tags -->
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
-    
+
     <!-- Canonical URL -->
     <link rel="canonical" href={canonicalURL} />
-    
+
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonicalURL} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:image" content={fullImageURL} />
-    
+
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image" />
     <meta property="twitter:url" content={canonicalURL} />
     <meta property="twitter:title" content={fullTitle} />
     <meta property="twitter:description" content={description} />
     <meta property="twitter:image" content={fullImageURL} />
-    
+
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
@@ -56,11 +56,11 @@ const fullImageURL = new URL(image, Astro.site || 'http://localhost:4321').href;
   </head>
   <body>
     <Header siteName={siteName} />
-    
+
     <main class="container main-content">
       <slot />
     </main>
-    
+
     <Footer siteName={siteName} />
   </body>
 </html>

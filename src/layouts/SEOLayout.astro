@@ -9,18 +9,20 @@ interface Props {
   modifiedTime?: string;
   author?: string;
   siteName?: string;
+  schema?: Record<string, unknown>;
 }
 
 const {
   title = 'My Astro Site',
   description = 'Fast, clean, SEO-first Astro site',
-  image = '/og-image.jpg',
+  image = '/og-image.svg',
   canonicalURL = new URL(Astro.url.pathname, Astro.site).href,
   type = 'website',
   publishedTime,
   modifiedTime,
   author = 'Your Name',
   siteName = 'My Astro Site',
+  schema,
 } = Astro.props;
 
 const fullTitle = title === siteName ? title : `${title} | ${siteName}`;
@@ -33,16 +35,16 @@ const fullImageURL = new URL(image, Astro.site).href;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="generator" content={Astro.generator} />
-    
+
     <!-- Primary Meta Tags -->
     <title>{fullTitle}</title>
     <meta name="title" content={fullTitle} />
     <meta name="description" content={description} />
     <meta name="author" content={author} />
-    
+
     <!-- Canonical URL -->
     <link rel="canonical" href={canonicalURL} />
-    
+
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content={type} />
     <meta property="og:url" content={canonicalURL} />
@@ -53,43 +55,46 @@ const fullImageURL = new URL(image, Astro.site).href;
     {publishedTime && <meta property="article:published_time" content={publishedTime} />}
     {modifiedTime && <meta property="article:modified_time" content={modifiedTime} />}
     {author && type === 'article' && <meta property="article:author" content={author} />}
-    
+
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image" />
     <meta property="twitter:url" content={canonicalURL} />
     <meta property="twitter:title" content={fullTitle} />
     <meta property="twitter:description" content={description} />
     <meta property="twitter:image" content={fullImageURL} />
-    
+
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="alternate icon" href="/favicon.ico" />
-    
+
     <!-- Sitemap -->
     <link rel="sitemap" href="/sitemap-index.xml" />
-    
+
+    <!-- JSON-LD Schema (Structured Data for SEO) -->
+    {schema && <script type="application/ld+json" set:html={JSON.stringify(schema)} />}
+
     <!-- RSS Feed (optional) -->
     <link rel="alternate" type="application/rss+xml" title={siteName} href="/rss.xml" />
-    
+
     <!-- Preconnect to external domains for performance -->
     <!-- Add your CDN or external domains here -->
     <!-- <link rel="preconnect" href="https://fonts.googleapis.com" /> -->
-    
+
     <!-- Styles -->
     <link rel="stylesheet" href="/src/styles/main.scss" />
-    
+
     <!-- Additional head content -->
     <slot name="head" />
   </head>
   <body>
     <slot name="header" />
-    
+
     <main class="main-content">
       <slot />
     </main>
-    
+
     <slot name="footer" />
-    
+
     <!-- Scripts -->
     <slot name="scripts" />
   </body>

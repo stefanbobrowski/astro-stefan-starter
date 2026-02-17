@@ -74,23 +74,26 @@ A production-ready Astro starter template with TypeScript, SCSS design tokens, c
 
 ### Prerequisites
 
-- Node.js 18+ 
+- Node.js 18+
 - npm, yarn, or pnpm
 
 ### Installation
 
 1. Clone or download this starter:
+
 ```bash
 # Or simply copy this folder to start a new project
 cd astro-stefan-starter
 ```
 
 2. Install dependencies:
+
 ```bash
 npm install
 ```
 
 3. Start the development server:
+
 ```bash
 npm run dev
 ```
@@ -99,12 +102,12 @@ npm run dev
 
 ## 📝 Scripts
 
-| Command                | Action                                           |
-| :--------------------- | :----------------------------------------------- |
-| `npm install`          | Install dependencies                              |
-| `npm run dev`          | Start dev server at `localhost:4321`             |
-| `npm run build`        | Build production site to `./dist/`               |
-| `npm run preview`      | Preview built site before deploying              |
+| Command           | Action                               |
+| :---------------- | :----------------------------------- |
+| `npm install`     | Install dependencies                 |
+| `npm run dev`     | Start dev server at `localhost:4321` |
+| `npm run build`   | Build production site to `./dist/`   |
+| `npm run preview` | Preview built site before deploying  |
 
 ## 🎨 Design System
 
@@ -113,6 +116,7 @@ npm run dev
 All design tokens are defined in `src/styles/_tokens/`:
 
 #### Colors
+
 ```scss
 --bg, --bg-muted, --bg-elevated
 --text, --text-muted, --text-subtle
@@ -122,11 +126,13 @@ All design tokens are defined in `src/styles/_tokens/`:
 ```
 
 #### Spacing
+
 ```scss
 --space-0 through --space-12
 ```
 
 #### Typography
+
 ```scss
 --text-xs through --text-5xl
 --font-normal, --font-medium, --font-semibold, --font-bold
@@ -134,6 +140,7 @@ All design tokens are defined in `src/styles/_tokens/`:
 ```
 
 #### Border Radius
+
 ```scss
 --radius-none through --radius-full
 ```
@@ -143,12 +150,14 @@ All design tokens are defined in `src/styles/_tokens/`:
 All components are fully typed and accept props for customization:
 
 #### Button
+
 ```astro
 <Button variant="primary">Click me</Button>
 <Button variant="ghost">Ghost Button</Button>
 ```
 
 #### Card
+
 ```astro
 <Card variant="elevated" padding="lg">
   <h3>Card Title</h3>
@@ -157,6 +166,7 @@ All components are fully typed and accept props for customization:
 ```
 
 #### Badge
+
 ```astro
 <Badge variant="success">Success</Badge>
 <Badge variant="warning">Warning</Badge>
@@ -167,6 +177,7 @@ See `/components` page for a full showcase.
 ## 🔍 SEO Features
 
 ### Built-in SEO
+
 - Meta tags (title, description)
 - Open Graph tags for social sharing
 - Twitter Card tags
@@ -183,11 +194,7 @@ Use `BaseLayout` for automatic SEO:
 import BaseLayout from '@layouts/BaseLayout.astro';
 ---
 
-<BaseLayout
-  title="Page Title"
-  description="Page description for SEO"
-  image="/og-image.jpg"
->
+<BaseLayout title="Page Title" description="Page description for SEO" image="/og-image.jpg">
   <!-- Your content -->
 </BaseLayout>
 ```
@@ -199,6 +206,7 @@ For more control, use `SEOLayout` which includes additional article metadata.
 ### Update Site Information
 
 1. **astro.config.mjs** - Update the `site` URL:
+
 ```js
 export default defineConfig({
   site: 'https://yoursite.com',
@@ -206,6 +214,7 @@ export default defineConfig({
 ```
 
 2. **src/lib/utils.ts** - Update the `siteConfig`:
+
 ```ts
 export const siteConfig: SiteConfig = {
   siteName: 'Your Site Name',
@@ -221,6 +230,7 @@ export const siteConfig: SiteConfig = {
 ### Customize Design Tokens
 
 Edit files in `src/styles/_tokens/` to match your brand:
+
 - `_colors.scss` - Brand colors
 - `_spacing.scss` - Spacing scale
 - `_typography.scss` - Font sizes, weights

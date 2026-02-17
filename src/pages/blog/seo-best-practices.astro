@@ -15,16 +15,16 @@ import Button from '@components/Button.astro';
   author="Author Name"
 >
   <Header slot="header" siteName="Astro Starter Kit" />
-  
+
   <article class="prose section-spacing">
     <div class="text-center">
       <div class="flex gap-2 justify-center mb-4">
         <Badge variant="warning">SEO</Badge>
         <Badge variant="default">Best Practices</Badge>
       </div>
-      
+
       <h1 class="hero-title">SEO Best Practices for Astro</h1>
-      
+
       <div class="flex gap-4 justify-center mt-4 text-sm text-muted">
         <span>By Author Name</span>
         <span>•</span>
@@ -36,14 +36,15 @@ import Button from '@components/Button.astro';
 
     <div class="stack mt-10">
       <p class="lead">
-        Astro is built for SEO success. This starter kit includes everything you need for excellent search engine 
-        visibility, but understanding the details helps you maximize results.
+        Astro is built for SEO success. This starter kit includes everything you need for excellent
+        search engine visibility, but understanding the details helps you maximize results.
       </p>
 
       <h2>Why Astro is SEO-Friendly</h2>
       <p>
-        Astro generates static HTML by default, which means search engines can easily crawl and index your content. 
-        Fast loading times and clean markup give you a significant SEO advantage.
+        Astro generates static HTML by default, which means search engines can easily crawl and
+        index your content. Fast loading times and clean markup give you a significant SEO
+        advantage.
       </p>
 
       <Card variant="bordered" padding="lg">
@@ -58,8 +59,8 @@ import Button from '@components/Button.astro';
 
       <h2>SEOLayout Component</h2>
       <p>
-        This starter includes a powerful <code>SEOLayout</code> component 
-        that handles all essential meta tags. This blog post uses it! Here's how:
+        This starter includes a powerful <code>SEOLayout</code> component that handles all essential meta
+        tags. This blog post uses it! Here's how:
       </p>
 
       <Card variant="elevated" padding="md">
@@ -112,9 +113,9 @@ import Button from '@components/Button.astro';
 
       <h2>robots.txt & Sitemap</h2>
       <p>
-        This starter includes a pre-configured <code>robots.txt</code> 
-        file and automatic XML sitemap generation via <code>@astrojs/sitemap</code>. 
-        The sitemap is automatically generated at build time and includes all your pages.
+        This starter includes a pre-configured <code>robots.txt</code>
+        file and automatic XML sitemap generation via <code>@astrojs/sitemap</code>. The sitemap is
+        automatically generated at build time and includes all your pages.
       </p>
 
       <Card variant="bordered" padding="lg">
@@ -126,21 +127,21 @@ import Button from '@components/Button.astro';
 
       <h2>Performance Optimization</h2>
       <p>
-        Google uses Core Web Vitals as ranking factors. Astro's zero-JS approach gives you excellent scores by default, 
-        but here are additional tips:
+        Google uses Core Web Vitals as ranking factors. Astro's zero-JS approach gives you excellent
+        scores by default, but here are additional tips:
       </p>
 
       <ul>
-        <li><strong>Image Optimization</strong> - Use Astro's Image component for automatic optimization</li>
+        <li>
+          <strong>Image Optimization</strong> - Use Astro's Image component for automatic optimization
+        </li>
         <li><strong>Minimal JavaScript</strong> - Only add interactivity where needed</li>
         <li><strong>CSS Optimization</strong> - SCSS compiles to minimal, optimized CSS</li>
         <li><strong>Font Loading</strong> - Use system fonts or preload custom fonts</li>
       </ul>
 
       <h2>Content Best Practices</h2>
-      <p>
-        Technical SEO is important, but content quality matters most:
-      </p>
+      <p>Technical SEO is important, but content quality matters most:</p>
 
       <Card variant="elevated" padding="lg">
         <ul>
@@ -154,9 +155,7 @@ import Button from '@components/Button.astro';
       </Card>
 
       <h2>Monitoring SEO Performance</h2>
-      <p>
-        After deployment, use these tools to monitor and improve your SEO:
-      </p>
+      <p>After deployment, use these tools to monitor and improve your SEO:</p>
       <ul>
         <li>Google Search Console - Index status and search performance</li>
         <li>Google Analytics - Traffic and user behavior</li>
@@ -174,6 +173,6 @@ import Button from '@components/Button.astro';
       </div>
     </div>
   </article>
-  
+
   <Footer slot="footer" siteName="Astro Starter Kit" />
 </SEOLayout>

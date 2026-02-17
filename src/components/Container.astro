@@ -1,10 +1,10 @@
 ---
 interface Props {
-  size?: "sm" | "md" | "lg" | "full";
-  as?: "div" | "section" | "article" | "main";
+  size?: 'sm' | 'md' | 'lg' | 'full';
+  as?: 'div' | 'section' | 'article' | 'main';
 }
 
-const { size = "md", as: Tag = "div" } = Astro.props;
+const { size = 'md', as: Tag = 'div' } = Astro.props;
 ---
 
 <Tag class={`container container--${size}`}>

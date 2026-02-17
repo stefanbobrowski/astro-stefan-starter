@@ -4,10 +4,7 @@ interface Props {
   orientation?: 'horizontal' | 'vertical';
 }
 
-const { 
-  spacing = 'md',
-  orientation = 'horizontal'
-} = Astro.props;
+const { spacing = 'md', orientation = 'horizontal' } = Astro.props;
 ---
 
 <hr class={`divider divider--${orientation} divider--spacing-${spacing}`} />

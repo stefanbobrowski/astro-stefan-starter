@@ -13,7 +13,8 @@
 }
 
 .footer__section {
-  h3, h4 {
+  h3,
+  h4 {
     margin: 0 0 var(--space-4);
   }
 }
@@ -47,13 +48,13 @@
   display: flex;
   flex-direction: column;
   gap: var(--space-3);
-  
+
   a {
     color: var(--text-muted);
     text-decoration: none;
     font-size: var(--text-sm);
     transition: color 0.2s ease;
-    
+
     &:hover {
       color: var(--accent);
     }
@@ -64,7 +65,7 @@
   padding-top: var(--space-6);
   border-top: 1px solid var(--border);
   text-align: center;
-  
+
   p {
     margin: 0;
     color: var(--text-subtle);
@@ -74,13 +75,13 @@
 
 .footer__credit {
   margin-top: var(--space-2);
-  
+
   a {
     color: var(--text-muted);
     text-decoration: none;
     font-weight: var(--font-medium);
     transition: color 0.2s ease;
-    
+
     &:hover {
       color: var(--accent);
     }

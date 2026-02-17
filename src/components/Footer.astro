@@ -4,10 +4,7 @@ interface Props {
   showSocial?: boolean;
 }
 
-const { 
-  siteName = 'Your Site',
-  showSocial = true 
-} = Astro.props;
+const { siteName = 'Your Site', showSocial = true } = Astro.props;
 
 const currentYear = new Date().getFullYear();
 ---
@@ -17,11 +14,9 @@ const currentYear = new Date().getFullYear();
     <div class="footer__content">
       <div class="footer__section">
         <h3 class="footer__title">{siteName}</h3>
-        <p class="footer__description">
-          Fast, clean, SEO-first web experiences.
-        </p>
+        <p class="footer__description">Fast, clean, SEO-first web experiences.</p>
       </div>
-      
+
       <div class="footer__section">
         <h4 class="footer__subtitle">Quick Links</h4>
         <ul class="footer__links">
@@ -32,7 +27,7 @@ const currentYear = new Date().getFullYear();
           <li><a href="/contact">Contact</a></li>
         </ul>
       </div>
-      
+
       <div class="footer__section">
         <h4 class="footer__subtitle">Legal</h4>
         <ul class="footer__links">
@@ -40,23 +35,39 @@ const currentYear = new Date().getFullYear();
           <li><a href="/terms">Terms of Service</a></li>
         </ul>
       </div>
-      
-      {showSocial && (
-        <div class="footer__section">
-          <h4 class="footer__subtitle">Connect</h4>
-          <ul class="footer__social">
-            <li><a href="#" aria-label="Twitter">Twitter</a></li>
-            <li><a href="#" aria-label="GitHub">GitHub</a></li>
-            <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
-          </ul>
-        </div>
-      )}
+
+      {
+        showSocial && (
+          <div class="footer__section">
+            <h4 class="footer__subtitle">Connect</h4>
+            <ul class="footer__social">
+              <li>
+                <a href="#" aria-label="Twitter">
+                  Twitter
+                </a>
+              </li>
+              <li>
+                <a href="#" aria-label="GitHub">
+                  GitHub
+                </a>
+              </li>
+              <li>
+                <a href="#" aria-label="LinkedIn">
+                  LinkedIn
+                </a>
+              </li>
+            </ul>
+          </div>
+        )
+      }
     </div>
-    
+
     <div class="footer__bottom">
       <p>&copy; {currentYear} {siteName}. All rights reserved.</p>
       <p class="footer__credit">
-        Built by <a href="https://stefanbobrowski.com/" target="_blank" rel="noopener noreferrer">Stefan Bobrowski</a>
+        Built by <a href="https://stefanbobrowski.com/" target="_blank" rel="noopener noreferrer"
+          >Stefan Bobrowski</a
+        >
       </p>
     </div>
   </div>
