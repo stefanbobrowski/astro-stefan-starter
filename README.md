@@ -1,4 +1,4 @@
-# 🚀 Astro Starter Kit
+# 🚀 Stefan Astro Starter
 
 A production-ready Astro starter template with TypeScript, SCSS design tokens, common UI components, and SEO best practices. Perfect for landing pages, marketing sites, blogs, and any SEO-focused web project.
 

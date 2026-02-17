@@ -5,7 +5,7 @@ import type { SiteConfig } from './types';
  * Update these values for your project
  */
 export const siteConfig: SiteConfig = {
-  siteName: 'Astro Starter Kit',
+  siteName: 'Stefan Astro Starter',
   siteUrl: 'https://yourdomain.com',
   description: 'A production-ready Astro starter with TypeScript, SCSS, and SEO best practices',
   author: 'Your Name',

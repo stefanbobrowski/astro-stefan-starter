@@ -1,6 +1,7 @@
 .grid {
   display: grid;
   gap: var(--space-5);
+  margin-bottom: var(--space-4);
 }
 
 .grid--cols-2 {
