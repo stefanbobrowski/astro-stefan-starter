@@ -161,7 +161,7 @@ All components are fully typed and accept props for customization:
 ```astro
 <Card variant="elevated" padding="lg">
   <h3>Card Title</h3>
-  <p>Card content.</p>
+  <p>Card content...</p>
 </Card>
 ```
 
