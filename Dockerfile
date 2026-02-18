@@ -26,8 +26,8 @@ RUN npm install -g serve
 # Copy built site from builder
 COPY --from=builder /app/dist ./dist
 
-# Expose port
-EXPOSE 3000
+# Expose port (Cloud Run uses 8080)
+EXPOSE 8080
 
 # Start the app
-CMD ["serve", "-s", "dist", "-l", "3000"]
+CMD ["serve", "-s", "dist", "-l", "8080"]
