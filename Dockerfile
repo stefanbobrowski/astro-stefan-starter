@@ -30,4 +30,4 @@ COPY --from=builder /app/dist ./dist
 EXPOSE 8080
 
 # Start the app
-CMD ["serve", "-s", "dist", "-l", "8080"]
+CMD ["serve", "dist", "-l", "8080"]
